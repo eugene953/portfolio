@@ -34,3 +34,38 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## Portfolio project structure
+
+
+my-portfolio/
+│
+├── app/                    # Main routing (Next.js App Router)
+│   ├── layout.tsx         # Global layout (Navbar + Footer)
+│   ├── page.tsx           # Home page
+│   ├── about/
+│   │   └── page.tsx
+│   ├── projects/
+│   │   └── page.tsx
+│   ├── contact/
+│   │   └── page.tsx
+│
+├── components/            # Reusable components
+│   ├── Navbar.tsx
+│   ├── Footer.tsx
+│   ├── ProjectCard.tsx
+│   ├── Button.tsx
+│
+├── styles/
+│   └── globals.css
+│
+├── public/                # Images, icons
+│
+├── lib/                   # Utilities & helpers
+│   ├── api.ts
+│   ├── constants.ts
+│   └── utils.ts 
+│
+└── types/                 # (optional)
+└── config/     # App config (SEO, metadata)

@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "contact": "Contact",
+    "cv": "CV",
+    "downloadCv": "Télécharger CV"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "name": "Nfoua Eugene Mgba",
+    "title": "Développeur Full Stack",
+    "description": "Je crée des applications web et mobiles modernes et performantes avec un accent sur l'expérience utilisateur et l'architecture évolutive. Je transforme des problèmes complexes en solutions numériques élégantes et fonctionnelles.",
+    "cta": "Voir mes projets",
+    "secondaryCta": "Me contacter",
+    "availability": "Disponible pour de nouvelles opportunités"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "description1": "Je suis un développeur Full Stack passionné avec une base solide dans les technologies web et mobiles modernes. Mon parcours dans le développement logiciel est guidé par la curiosité de comprendre le fonctionnement des choses et le désir de créer des outils qui font la différence.",
+    "description2": "Avec une expertise en développement frontend et backend, j'aime créer des expériences numériques fluides qui sont non seulement visuellement superbes, mais aussi techniquement robustes. J'apprends constamment et je reste à jour avec les dernières tendances de l'industrie.",
+    "yearsExp": "5+",
+    "yearsExpLabel": "Années d'expérience",
+    "projectsCompleted": "50+",
+    "projectsCompletedLabel": "Projets Terminés"
+  },
+  "skills": {
+    "title": "Arsenal Technique",
+    "description": "Une boîte à outils complète de technologies modernes que j'utilise pour créer des applications évolutives et performantes.",
+    "categories": [
+      {
+        "category": "Frontend",
+        "items": ["HTML", "CSS", "Reactjs", "Next.js", "Angular", "React native", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux"]
+      },
+      {
+        "category": "Backend",
+        "items": ["Node.js", "Nest.js", "Express", "PostgreSQL", "MongoDB", "Websocket", "Prisma"]
+      },
+      {
+        "category": "Outils & DevOps",
+        "items": ["Git", "Docker", "Vercel", "CI/CD", "Linux"]
+      },
+      {
+        "category": "Mobile & Autres",
+        "items": ["React Native", "Unit Testing", "API REST", "Design Système"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projets Phares",
+    "description": "Une sélection de mes projets récents qui mettent en valeur mes compétences techniques et mes capacités de résolution de problèmes.",
+    "items": [
+      {
+        "title": "Site d'E-Learning",
+        "description": "Une plateforme d'apprentissage complète avec streaming vidéo en temps réel, paiements sécurisés et un tableau de bord d'administration intuitif.",
+        "image": "/MAAUTECH.png",
+        "tags": ["Next.js", "TypeScript", "Stripe", "Prisma", "Nest.js", "PostgreSQL", "JWT", "Redux"],
+        "demo": "#",
+        "github": "#"
+      },
+      {
+        "title": "My Cimencam",
+        "description": "Une plateforme qui fournit des informations sur les différents produits et prix de Cimencam au public pour les ventes.",
+        "image": "/MYCIMENCAM.png",
+        "tags": ["Angular", "Nest.js", "MongoDB"],
+        "demo": "https://mycimencam.com/",
+        "github": "https://bitbucket.org/londoteam/mycimencam-website/src?search_id=60c361ea-78b5-4a0a-ad77-c4869fe49a7e"
+      },
+      {
+        "title": "Cimencam Logistics (Fluid)",
+        "description": "Une plateforme pour suivre la logistique de Cimencam et gérer les mouvements de flotte.",
+        "image": "/FLUID.png",
+        "tags": ["Ionic", "MongoDB", "Node.js", "Express"],
+        "demo": "https://app.cimencam-logistique.com/#/home",
+        "github": "https://bitbucket.org/londoteam/cimencam-logistique-web/src/master/?search_id=24142199-6697-442f-b345-ea7a8d98ab70"
+      },
+      {
+        "title": "Chatbot de Soutien en Santé Mentale",
+        "description": "Application mobile avec chatbot conçue pour le soutien en santé mentale, spécialement adaptée pour communiquer dans les dialectes locaux.",
+        "image": "/THERAID.png",
+        "tags": ["React Native", "Node.js", "Express", "PostgreSQL", "Rasa"],
+        "demo": "#",
+        "github": "https://github.com/eugene953/TheraAid-Client"
+      },
+      {
+        "title": "BCINET",
+        "description": "Une application web bancaire avec paiements sécurisés et un tableau de bord d'administration intuitif.",
+        "image": "/BCINET.png",
+        "tags": ["Angular", "TypeScript", "Nest.js", "MongoDB"],
+        "demo": "https://bcinet.bcicongo.com/home",
+        "github": "https://bitbucket.org/londoteam/banking-bci-website/src/master/?search_id=e79ef68d-e205-4a65-96c9-1c1f490139eb"
+      }
+    ],
+    "sourceCode": "Code Source",
+    "liveDemo": "Voir en direct"
+  },
+  "contact": {
+    "title": "Restons en contact",
+    "description": "Vous avez un projet en tête ou vous voulez juste dire bonjour ? N'hésitez pas à me contacter. Je suis toujours ouvert pour discuter de nouvelles opportunités et collaborations.",
+    "email": "Email",
+    "phone": "Téléphone",
+    "location": "Localisation",
+    "emailValue": "nfouaeugene953@gmail.com",
+    "phoneValue": "+237 678697513",
+    "locationValue": "Cameroun",
+    "form": {
+      "nameLabel": "Votre Nom",
+      "namePlaceholder": "Jean Dupont",
+      "emailLabel": "Adresse Email",
+      "emailPlaceholder": "jean@exemple.com",
+      "subjectLabel": "Sujet",
+      "subjectPlaceholder": "Demande de projet",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Parlez-moi de votre projet...",
+      "sendButton": "Envoyer le Message",
+      "sendingButton": "Envoi...",
+      "successMessage": "Merci ! Votre message a été envoyé avec succès.",
+      "errorMessage": "Oups ! Un problème est survenu. Veuillez réessayer plus tard.",
+      "emailJsErrorMessage": "Oups ! {0}. Veuillez vérifier vos identifiants."
+    }
+  },
+  "footer": {
+    "description": "Construire l'avenir du web, un pixel à la fois. Conçu et développé avec passion.",
+    "copyright": "© {0} Nfoua Eugene Mgba. Tous droits réservés."
+  }
+}

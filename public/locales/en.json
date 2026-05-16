@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cv": "CV",
+    "downloadCv": "Download CV"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Nfoua Eugene Mgba",
+    "title": "Full Stack Developer",
+    "description": "Crafting modern, high-performance web and Mobile applications with a focus on user experience and scalable architecture. I transform complex problems into elegant, functional digital solutions.",
+    "cta": "View My Work",
+    "secondaryCta": "Contact Me",
+    "availability": "Available for new opportunities"
+  },
+  "about": {
+    "title": "About Me",
+    "description1": "I am a passionate Full Stack Developer with a strong foundation in modern web and mobile technologies. My journey in software development is driven by a curiosity to understand how things work and a desire to build tools that make a difference.",
+    "description2": "With expertise in both frontend and backend development, I enjoy creating seamless digital experiences that are not only visually stunning but also technically robust. I'm constantly learning and staying up-to-date with the latest industry trends.",
+    "yearsExp": "5+",
+    "yearsExpLabel": "Years Experience",
+    "projectsCompleted": "50+",
+    "projectsCompletedLabel": "Projects Completed"
+  },
+  "skills": {
+    "title": "Technical Arsenal",
+    "description": "A comprehensive toolkit of modern technologies I use to build scalable and performant applications.",
+    "categories": [
+      {
+        "category": "Frontend",
+        "items": ["HTML", "CSS", "Reactjs", "Next.js", "Angular", "React native", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux"]
+      },
+      {
+        "category": "Backend",
+        "items": ["Node.js", "Nest.js", "Express", "PostgreSQL", "MongoDB", "Websocket", "Prisma"]
+      },
+      {
+        "category": "Tools & DevOps",
+        "items": ["Git", "Docker", "Vercel", "CI/CD", "Linux"]
+      },
+      {
+        "category": "Mobile & Others",
+        "items": ["React Native", "Unit Testing", "REST APIs", "System Design"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured Work",
+    "description": "A selection of my recent projects that showcase my technical skills and problem-solving abilities.",
+    "items": [
+      {
+        "title": "E-Learning site",
+        "description": "A full-featured learning platform with real-time video streaming, secure payments, and an intuitive admin dashboard.",
+        "image": "/MAAUTECH.png",
+        "tags": ["Next.js", "TypeScript", "Stripe", "Prisma", "Nest.js", "PostgreSQL", "JWT", "Redux"],
+        "demo": "#",
+        "github": "#"
+      },
+      {
+        "title": "My Cimencam",
+        "description": "A platform that provide information about cimencam different products and prices to the public for sales.",
+        "image": "/MYCIMENCAM.png",
+        "tags": ["Angular", "Nest.js", "MongoDB"],
+        "demo": "https://mycimencam.com/",
+        "github": "https://bitbucket.org/londoteam/mycimencam-website/src?search_id=60c361ea-78b5-4a0a-ad77-c4869fe49a7e"
+      },
+      {
+        "title": "Cimencam Logistics(Fluid)",
+        "description": "A platform for tracking cimencam logistics and managing fleet movement.",
+        "image": "/FLUID.png",
+        "tags": ["Ionic", "MongoDB", "Node.js", "Express"],
+        "demo": "https://app.cimencam-logistique.com/#/home",
+        "github": "https://bitbucket.org/londoteam/cimencam-logistique-web/src/master/?search_id=24142199-6697-442f-b345-ea7a8d98ab70"
+      },
+      {
+        "title": "Mental Health Support Chatbot",
+        "description": "mobile application chatbot designed for mental health support, specifically tailored to communicate in local dialects",
+        "image": "/THERAID.png",
+        "tags": ["React Native", "Node.js", "Express", "PostgreSQL", "Rasa"],
+        "demo": "#",
+        "github": "https://github.com/eugene953/TheraAid-Client"
+      },
+      {
+        "title": "BCINET",
+        "description": "A banking web application with secure payments, and an intuitive admin dashboard.",
+        "image": "/BCINET.png",
+        "tags": ["Angular", "TypeScript", "Nest.js", "MongoDB"],
+        "demo": "https://bcinet.bcicongo.com/home",
+        "github": "https://bitbucket.org/londoteam/banking-bci-website/src/master/?search_id=e79ef68d-e205-4a65-96c9-1c1f490139eb"
+      }
+    ],
+    "sourceCode": "Source Code",
+    "liveDemo": "Live Demo"
+  },
+  "contact": {
+    "title": "Let’s connect",
+    "description": "Have a project in mind or just want to say hi? Feel free to reach out. I’m always open to discussing new opportunities and collaborations.",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "emailValue": "nfouaeugene953@gmail.com",
+    "phoneValue": "+237 678697513",
+    "locationValue": "Cameroon",
+    "form": {
+      "nameLabel": "Your Name",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Project Inquiry",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me about your project...",
+      "sendButton": "Send Message",
+      "sendingButton": "Sending...",
+      "successMessage": "Thank you! Your message has been sent successfully.",
+      "errorMessage": "Oops! Something went wrong. Please try again later.",
+      "emailJsErrorMessage": "Oops! {0}. Please check your credentials."
+    }
+  },
+  "footer": {
+    "description": "Building the future of the web, one pixel at a time. Designed and developed with passion.",
+    "copyright": "© {0} Nfoua Eugene Mgba. All rights reserved."
+  }
+}
