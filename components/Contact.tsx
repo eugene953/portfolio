@@ -6,7 +6,7 @@ import { Mail, Phone, MapPin, Send, Loader2 } from "lucide-react";
 import { portfolioData } from "@/config/portfolio-data";
 import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
-import { EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY } from "@/.env-variables";
+import { EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY } from "@/config/emailjs";
 import { useLanguage } from "@/components/LanguageProvider";
 
 export default function Contact() {
